@@ -1,0 +1,18 @@
+{
+  "FileVersion": 3,
+  "Version": 4,
+  "VersionName": "2.1.0",
+  "FriendlyName": "Arc Aim",
+  "Description": "Drop-in VALORANT-inspired movement and gunplay. Includes a playable first-person pawn, rifle, custom pawn component, tracers and shot telemetry.",
+  "CreatedBy": "KrishRVH",
+  "DocsURL": "https://github.com/KrishRVH/ArcAim",
+  "Category": "Gameplay",
+  "CanContainContent": true,
+  "Modules": [
+    {
+      "Name": "ArcAim",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
